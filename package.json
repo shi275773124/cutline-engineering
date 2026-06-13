@@ -1,0 +1,24 @@
+{
+  "name": "cutline-engineering",
+  "version": "0.1.0",
+  "description": "Smallest safe change for AI coding agents. No bloat. No skipped gates.",
+  "license": "MIT",
+  "keywords": [
+    "ai-agents",
+    "yagni",
+    "minimal-diff",
+    "code-review",
+    "engineering-discipline"
+  ],
+  "files": [
+    "AGENTS.md",
+    "skills/",
+    "commands/",
+    "examples/",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "scripts": {
+    "check": "python3 scripts/check.py"
+  }
+}
